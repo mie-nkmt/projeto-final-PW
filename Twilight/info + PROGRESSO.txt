@@ -1,11 +1,7 @@
 - NÃO precisa apresentação (VAMBORAA :D)
 - O projeto pode ser entregue até dia 1 de dezembro (um dia a mais doq eu tava esperando)
 - Precisa ter um arquivo de texto no github mostrando o que cada participante fez
-- Só precisa mandar o link do github onde o projeto está
-
-Em resumo, GG
-
-Meu plano: Tentar finalizar o site até sexta feira, com o resto do tempo para deixar ele responsivo
+- Só precisa (uma só pessoa) mandar o link do github onde o projeto está
 
 O que falta (Dividi em diversos pedaços menores para tentar facilitar):
 
