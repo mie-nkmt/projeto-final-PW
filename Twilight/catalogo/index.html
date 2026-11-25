@@ -3,12 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
     <title>Twilight - Catálogo</title>
 </head>
-<body>
 <nav class="navbar">
-
     <a href="../index.html">
     <img class="logo-nav" src="../img/logo.png" alt="Logo da Twilight">
     </a>
@@ -17,19 +15,32 @@
         <a href="" class="nav-opt">pag2</a>
     </div>
 
-    <ul class="nav-links" id="accountbox">
-        <div class="nav-links" id="buttonbox">
+    <ul class="nav-links">
         <li><a href="../login/index.html" class="nav-btn">Login</a></li>
         <li><a href="../cadastro/index.html" class="nav-btn">Cadastrar</a></li>
-        </div>
     </ul>
 </nav>
-    
-<script src="../script.js"></script>
+<body>
+    <header>
+    <input id="input-pesquisa" type="search" placeholder="Buscar jogo..."> 
+    <button type="submit" onclick="buscarJogo()">Buscar</button>
+    <div id="generos">
+        <select id="select-categoria">
+            <option value="todos">Todas as categorias</option>
+            <option value="combate">Combate</option>
+            <option value="acao">Ação</option>
+            <option value="corrida">Corrida</option>
+        </select>
+    </div>
+    </header>
 
+    <section class="secao-jogos">
+        <h1 class="titulo-secao">JOGOS</h1>
+        <div id="catalogo-jogos" class="grid-jogos"></div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
 <footer class="rodape">
 <p>&copy; 2026 Twilight</p>
 </footer>
-
-</body>
-</html>
