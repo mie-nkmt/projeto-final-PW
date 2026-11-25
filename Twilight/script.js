@@ -44,7 +44,7 @@ function login() {
         sessionStorage.setItem("signed", "1");
         sessionStorage.setItem("admLog", "1");
 
-        window.location.href = "../catalogo/index.html";
+        window.location.href = "../adm/index.html";
 
     } else {
         window.alert("Usuário ou senha incorretos");

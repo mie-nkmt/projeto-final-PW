@@ -6,32 +6,196 @@
     <link rel="stylesheet" href="style.css">
     <title>Twilight</title>
 </head>
+<body>
+
 <nav class="navbar">
-
     <a href="index.html">
-    <img class="logo-nav" src="img/logo.png" alt="Logo da Twilight">
+        <img class="logo-nav" src="img/logo.png" alt="Logo da Twilight">
     </a>
-    <div class="options">
-        <a href="catalogo/index.html" class="nav-opt">Catálogo</a>
-        <a href="" class="nav-opt">pag2</a>
-    </div>
+    
+    <h1>Twilight</h1>
 
-    <ul class="nav-links" id="accountbox">
+     <ul class="nav-links" id="accountbox">
         <div class="nav-links" id="buttonbox">
         <li><a href="login/index.html" class="nav-btn">Login</a></li>
         <li><a href="cadastro/index.html" class="nav-btn">Cadastrar</a></li>
         </div>
     </ul>
 </nav>
-<body>
 
+<main>
 
-    <h1>Twilight</h1>
-    <p>Diversos jogos ou sla kkkkkkkkk</p>
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-texto">
+                <span class="hero-tag">Quem somos</span>
+                <h1>Twilight</h1>
+                <p>
+                    A Twilight é uma loja de jogos digitais criada por um grupo de estudantes
+                    apaixonados por games. Reunimos jogos de vários estilos e preços em um só
+                    lugar, de forma simples e acessível para todo mundo.
+                </p>
+                <a href="catalogo/index.html" class="btn-entrar btn-hero">Ver catálogo</a>
+            </div>
+
+            <div class="hero-img">
+                <img src="img/jogo-destaque.jpg" alt="Jogo em destaque da Twilight"
+                     onerror="this.style.display='none'">
+                <span class="hero-img-legenda">Imagem do jogo em destaque</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao tom-1" id="como-funciona">
+        <div class="secao-inner">
+            <h2>Como funciona</h2>
+            <div class="passos">
+                <div class="passo">
+                    <span class="passo-num">1</span>
+                    <h3>Crie sua conta</h3>
+                    <p>Faça seu cadastro gratuito em poucos segundos.</p>
+                </div>
+                <div class="passo">
+                    <span class="passo-num">2</span>
+                    <h3>Escolha seu jogo</h3>
+                    <p>Navegue pelo catálogo e encontre o jogo ideal para você.</p>
+                </div>
+                <div class="passo">
+                    <span class="passo-num">3</span>
+                    <h3>Jogue</h3>
+                    <p>Finalize a compra e comece a jogar na hora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao tom-2" id="tipos-de-jogos">
+        <div class="secao-inner">
+            <h2>Tipos de jogos</h2>
+            <div class="tipos-row">
+                <div class="card-tipo">
+                    <span class="tipo-icone">⚔️</span>
+                    <h3>Ação</h3>
+                    <p>Adrenalina e reflexos rápidos.</p>
+                </div>
+                <div class="card-tipo">
+                    <span class="tipo-icone">🧙</span>
+                    <h3>RPG</h3>
+                    <p>Mundos enormes e histórias profundas.</p>
+                </div>
+                <div class="card-tipo">
+                    <span class="tipo-icone">👻</span>
+                    <h3>Terror</h3>
+                    <p>Para quem gosta de sentir medo.</p>
+                </div>
+                <div class="card-tipo">
+                    <span class="tipo-icone">⚽</span>
+                    <h3>Esportes</h3>
+                    <p>Futebol, corrida, basquete e mais.</p>
+                </div>
+                <div class="card-tipo">
+                    <span class="tipo-icone">🧩</span>
+                    <h3>Puzzle</h3>
+                    <p>Desafios para exercitar a mente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao tom-3" id="precos">
+        <div class="secao-inner">
+            <h2>Variedade de preços</h2>
+            <p class="secao-sub">Temos opções para todos os bolsos.</p>
+            <div class="precos-row">
+                <div class="card-preco">
+                    <h3>Grátis</h3>
+                    <p class="preco-valor">R$ 0</p>
+                    <p>Jogos gratuitos para experimentar sem compromisso.</p>
+                </div>
+                <div class="card-preco">
+                    <h3>Econômicos</h3>
+                    <p class="preco-valor">Até R$ 30</p>
+                    <p>Ótimos jogos independentes com preço baixo.</p>
+                </div>
+                <div class="card-preco destaque">
+                    <span class="selo">Mais escolhido</span>
+                    <h3>Intermediários</h3>
+                    <p class="preco-valor">R$ 30 a R$ 120</p>
+                    <p>O melhor equilíbrio entre qualidade e preço.</p>
+                </div>
+                <div class="card-preco">
+                    <h3>Premium</h3>
+                    <p class="preco-valor">Acima de R$ 120</p>
+                    <p>Grandes lançamentos e produções de alto nível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao tom-4" id="mais-vendidos">
+        <div class="secao-inner">
+            <h2>Mais vendidos</h2>
+            <div class="jogos-row">
+                <article class="card-jogo">
+                    <div class="jogo-capa capa-1"><span class="rank">#1</span></div>
+                    <div class="jogo-info">
+                        <h3>Nome do Jogo 1</h3>
+                        <p class="jogo-genero">Ação</p>
+                        <p class="jogo-preco">R$ 99,90</p>
+                    </div>
+                </article>
+                <article class="card-jogo">
+                    <div class="jogo-capa capa-2"><span class="rank">#2</span></div>
+                    <div class="jogo-info">
+                        <h3>Nome do Jogo 2</h3>
+                        <p class="jogo-genero">RPG</p>
+                        <p class="jogo-preco">R$ 149,90</p>
+                    </div>
+                </article>
+                <article class="card-jogo">
+                    <div class="jogo-capa capa-3"><span class="rank">#3</span></div>
+                    <div class="jogo-info">
+                        <h3>Nome do Jogo 3</h3>
+                        <p class="jogo-genero">Terror</p>
+                        <p class="jogo-preco">R$ 59,90</p>
+                    </div>
+                </article>
+            </div>
+            <a href="catalogo/index.html" class="bluelink">Ver todos os jogos →</a>
+        </div>
+    </section>
+
+</main>
+</body>
+<script src="script.js"></script>
+
+<footer class="rodape">
+    <div class="rodape-grid">
+        <div class="rodape-col rodape-marca">
+            <img class="rodape-logo" src="img/logo.png" alt="Logo da Twilight">
+            <p>Jogos para todos os estilos e todos os bolsos.</p>
+        </div>
+
+        <div class="rodape-col">
+            <h4>Navegação</h4>
+            <a href="index.html">Início</a>
+            <a href="catalogo/index.html">Catálogo</a>
+            <a href="login/index.html">Login</a>
+            <a href="cadastro/index.html">Cadastrar</a>
+        </div>
+
+        <div class="rodape-col">
+            <h4>Fale com a gente</h4>
+            <a href="https://instagram.com/twilightgames" target="_blank">📷 Instagram: @twilight.games</a>
+            <a href="https://x.com/twilightgames" target="_blank">𝕏 X: @twilightgames</a>
+            <a href="#">📞 (11) 90000-0000</a>
+        </div>
+    </div>
+
+    <div class="rodape-base">
+        <p>&copy; 2026 Twilight. Todos os direitos reservados.</p>
+    </div>
+</footer>
 
 </body>
 </html>
-<script src="script.js"></script>
-<footer class="rodape">
-<p>&copy; 2026 Twilight</p>
-</footer>
