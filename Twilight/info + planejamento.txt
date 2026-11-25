@@ -15,9 +15,7 @@ O que falta (Dividi em diversos pedaços menores para tentar facilitar):
      - Caso já tenha adicionado ao carrinho, mostrar "Esse jogo foi adicionado carrinho, VER CARRINHO" no lugar do botão de adicionar ao carrinho
 
 - Página de login / cadastro
-     - A única função da aba "login" será para logar na conta de ADM
-     - Caso tente logar com outra conta, mostrar "Usuário ou senha incorretos"
-     - Quando criar uma conta nova, atualizar todas as páginas para mostrar o nome da conta e uma foto genérica
+     FEITO!!
 
 - Página de ADM
      - É sincronizado com a página CATÁLOGO e PÁGINA PRINCIPAL

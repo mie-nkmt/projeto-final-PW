@@ -131,6 +131,10 @@ nav ul, .nav-links {
     transition: all 0.3s ease;
 }
 
+.options {
+    margin-left: 20px;
+}
+
 @media (min-width: 375px) {
    .nav-opt {
     font-size: 12px;
@@ -177,6 +181,11 @@ nav ul, .nav-links {
     .nav-links {
     margin-right: 0px;
 }
+}
+
+.user {
+    font-weight: bold;
+    font-size: 110%;
 }
 
 .login-container {
