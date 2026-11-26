@@ -125,42 +125,12 @@ nav ul, .nav-links {
     transition: all 0.3s ease;
 }
 
-@media (min-width: 375px) {
-   .nav-btn {
-    text-align: right;
-    font-size: 11px;
-    padding: 5px 10px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-btn {
-    font-size: 16px;
-    padding: 8px 16px;
-}
-}
-
 .logo-nav {
     width: 50px;
     margin-left: -25px;
     max-width: 75px;
     float: left;
     transition: transform 0.3s;
-}
-
-
-@media (min-width: 400px) {
-    .logo-nav {
-    width: 50px;
-    margin-left: -25px;
-}
-}
-
-@media (min-width: 1024px) {
-    .logo-nav {
-    width: 75px;
-    margin-left: 0px;
-}
 }
 
 .logo-nav:hover {
@@ -181,20 +151,6 @@ nav ul, .nav-links {
     transition: all 0.3s ease;
 }
 
-@media (min-width: 375px) {
-   .nav-opt {
-    font-size: 12px;
-    gap: 10px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-opt {
-    font-size: 16px;
-    gap: 20px;
-}
-}
-
 nav ul, .nav-links {
     list-style: none; 
     padding: 0;
@@ -209,26 +165,6 @@ nav ul, .nav-links {
     align-self: justify;
 }
 
-@media (min-width: 375px) {
-    .nav-links {
-    margin-right: -30px;
-    gap: 2px;
-}
-}
-
-@media (min-width: 400px) {
-    .nav-links {
-    margin-right: -30px;
-    gap: 15px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-links {
-    margin-right: 0px;
-}
-}
-
 .login-container {
     background: linear-gradient(rgb(27, 30, 97), rgb(26, 14, 44));
     color: white;
@@ -240,12 +176,6 @@ nav ul, .nav-links {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     margin-bottom: 25px;
     max-width: 450px;
-}
-
-@media (min-width: 400px) {
-    .login-container {
-    width: 70%;
-}
 }
 
 .login-container h2 {
@@ -349,17 +279,6 @@ nav ul, .nav-links {
     border-top: 1px solid rgba(0, 255, 255, 0.219);
 }
 
-@media (min-width: 400px) {
-    .rodape {
-    font-size: 80%;
-  }
-}
-
-@media (min-width: 1024px) {
-    .rodape {
-    font-size: 100%;
-  }
-}
 .secao-jogos {
   background-color: #22123d; 
   border: 3px solid #8a2be2; 
@@ -578,42 +497,12 @@ nav ul, .nav-links {
     transition: all 0.3s ease;
 }
 
-@media (min-width: 375px) {
-   .nav-btn {
-    text-align: right;
-    font-size: 11px;
-    padding: 5px 10px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-btn {
-    font-size: 16px;
-    padding: 8px 16px;
-}
-}
-
 .logo-nav {
     width: 50px;
     margin-left: -25px;
     max-width: 75px;
     float: left;
     transition: transform 0.3s;
-}
-
-
-@media (min-width: 400px) {
-    .logo-nav {
-    width: 50px;
-    margin-left: -25px;
-}
-}
-
-@media (min-width: 1024px) {
-    .logo-nav {
-    width: 75px;
-    margin-left: 0px;
-}
 }
 
 .logo-nav:hover {
@@ -634,20 +523,6 @@ nav ul, .nav-links {
     transition: all 0.3s ease;
 }
 
-@media (min-width: 375px) {
-   .nav-opt {
-    font-size: 12px;
-    gap: 10px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-opt {
-    font-size: 16px;
-    gap: 20px;
-}
-}
-
 nav ul, .nav-links {
     list-style: none; 
     padding: 0;
@@ -662,26 +537,6 @@ nav ul, .nav-links {
     align-self: justify;
 }
 
-@media (min-width: 375px) {
-    .nav-links {
-    margin-right: -30px;
-    gap: 2px;
-}
-}
-
-@media (min-width: 400px) {
-    .nav-links {
-    margin-right: -30px;
-    gap: 15px;
-}
-}
-
-@media (min-width: 1024px) {
-    .nav-links {
-    margin-right: 0px;
-}
-}
-
 .login-container {
     background: linear-gradient(rgb(27, 30, 97), rgb(26, 14, 44));
     color: white;
@@ -693,12 +548,6 @@ nav ul, .nav-links {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     margin-bottom: 25px;
     max-width: 450px;
-}
-
-@media (min-width: 400px) {
-    .login-container {
-    width: 70%;
-}
 }
 
 .login-container h2 {
@@ -802,17 +651,6 @@ nav ul, .nav-links {
     border-top: 1px solid rgba(0, 255, 255, 0.219);
 }
 
-@media (min-width: 400px) {
-    .rodape {
-    font-size: 80%;
-  }
-}
-
-@media (min-width: 1024px) {
-    .rodape {
-    font-size: 100%;
-  }
-}
 .secao-jogos {
   background-color: #22123d; 
   border: 3px solid #8a2be2; 
@@ -903,4 +741,172 @@ nav ul, .nav-links {
   color: #cfd8dc;
   font-size: 1.2rem;
   padding: 40px 0;
+}
+
+/*responsividade*/
+
+@media (min-width: 375px) {
+   .nav-btn {
+    text-align: right;
+    font-size: 11px;
+    padding: 5px 10px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-btn {
+    font-size: 16px;
+    padding: 8px 16px;
+}
+}
+
+@media (min-width: 375px) {
+   .nav-btn {
+    text-align: right;
+    font-size: 11px;
+    padding: 5px 10px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-btn {
+    font-size: 16px;
+    padding: 8px 16px;
+}
+}
+
+@media (min-width: 400px) {
+    .logo-nav {
+    width: 50px;
+    margin-left: -25px;
+}
+}
+
+@media (min-width: 1024px) {
+    .logo-nav {
+    width: 75px;
+    margin-left: 0px;
+}
+}
+
+@media (min-width: 375px) {
+   .nav-opt {
+    font-size: 12px;
+    gap: 10px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-opt {
+    font-size: 16px;
+    gap: 20px;
+}
+}
+
+@media (min-width: 375px) {
+    .nav-links {
+    margin-right: -30px;
+    gap: 2px;
+}
+}
+
+@media (min-width: 400px) {
+    .nav-links {
+    margin-right: -30px;
+    gap: 15px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-links {
+    margin-right: 0px;
+}
+}
+
+@media (min-width: 400px) {
+    .login-container {
+    width: 70%;
+}
+}
+
+@media (min-width: 400px) {
+    .rodape {
+    font-size: 80%;
+  }
+}
+
+@media (min-width: 1024px) {
+    .rodape {
+    font-size: 100%;
+  }
+}
+
+@media (min-width: 400px) {
+    .logo-nav {
+    width: 50px;
+    margin-left: -25px;
+}
+}
+
+@media (min-width: 1024px) {
+    .logo-nav {
+    width: 75px;
+    margin-left: 0px;
+}
+}
+
+@media (min-width: 375px) {
+   .nav-opt {
+    font-size: 12px;
+    gap: 10px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-opt {
+    font-size: 16px;
+    gap: 20px;
+}
+}
+
+@media (min-width: 375px) {
+    .nav-links {
+    margin-right: -30px;
+    gap: 2px;
+}
+}
+
+@media (min-width: 400px) {
+    .nav-links {
+    margin-right: -30px;
+    gap: 15px;
+}
+}
+
+@media (min-width: 1024px) {
+    .nav-links {
+    margin-right: 0px;
+}
+}
+
+@media (min-width: 400px) {
+    .login-container {
+    width: 70%;
+}
+}
+
+
+
+
+
+@media (min-width: 400px) {
+    .rodape {
+    font-size: 80%;
+  }
+}
+
+@media (min-width: 1024px) {
+    .rodape {
+    font-size: 100%;
+  }
 }

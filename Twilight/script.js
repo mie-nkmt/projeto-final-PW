@@ -1,6 +1,3 @@
-//signed = 0;       //Desativa o comentario pra ativar e reiniciar a variável
-//admLog = 0;       //Desativa o comentario pra ativar e reiniciar a variável
-
 const accountbox = document.getElementById("accountbox");
 const buttonbox = document.getElementById("buttonbox");
 const btnLog = document.getElementById("btnLog");
@@ -18,9 +15,8 @@ let signed = sessionStorage.getItem("signed");
 let admLog = sessionStorage.getItem("admLog");
 let account = sessionStorage.getItem("account");
 
-// CONTA NO CANTO DA TELA
-function signlog() { // Retira o botão de LOGIN e CADASTRO se "signed" = 1
-if (signed === "1") {
+function signlog() { 
+if (signed === "1" && buttonbox && accountbox) {
     {
         buttonbox.remove();
 
@@ -33,7 +29,6 @@ if (signed === "1") {
 }
 }
 
-// PÁGINA DE LOGIN
 function login() {
 
     if (!emailLog || !senhaLog) return;
@@ -43,6 +38,7 @@ function login() {
 
         sessionStorage.setItem("signed", "1");
         sessionStorage.setItem("admLog", "1");
+        sessionStorage.setItem("account", "twilightADM");
 
         window.location.href = "../adm/index.html";
 
@@ -51,7 +47,6 @@ function login() {
     }
 }
 
-// PÁGINA DE CADASTRO
 function signup() {
 
     if (!userSign || !emailSign || !senhaSign || !senhaConfSign) return;
