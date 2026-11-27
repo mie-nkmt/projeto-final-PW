@@ -7,6 +7,18 @@
   let jogoAberto = null; // jogo que está na janela de detalhes
   let listaDeJogos = carregarJogos();
 
+  // estilo do botão cinza (quando o jogo já está no carrinho)
+  const estiloBtn = document.createElement("style");
+  estiloBtn.textContent = `
+    .btn-carrinho.ja-adicionado, .btn-carrinho.ja-adicionado:hover {
+      background: #6b6b6b !important;
+      color: #d0d0d0 !important;
+      cursor: not-allowed !important;
+      transform: none !important;
+      box-shadow: none !important;
+    }`;
+  document.head.appendChild(estiloBtn);
+
   selectCategoria.innerHTML = '<option value="todos">Todas as categorias</option>' +
     Object.entries(CATEGORIAS).map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
 
@@ -45,7 +57,7 @@
   function abrirDetalhe(j) {
     const $ = id => document.getElementById(id);
     jogoAberto = j;
-    resetarBotaoCarrinho();
+    atualizarBotaoCarrinho();
     $("det-capa").style.backgroundImage = j.imagem ? `url("${j.imagem}")` : "none";
     $("det-nome").textContent = j.nome;
     $("det-cat").textContent = CATEGORIAS[j.categoria] || j.categoria;
@@ -60,9 +72,16 @@
   document.getElementById("det-fechar").addEventListener("click", () => modal.close());
 
   // ---------- botão "Adicionar ao carrinho" ----------
-  function resetarBotaoCarrinho() {
-    btnCarrinho.textContent = "🛒 Adicionar ao carrinho";
+  // Se o jogo já está no carrinho, o botão fica cinza e avisa. Senão, aparece normal.
+  function atualizarBotaoCarrinho() {
     btnCarrinho.classList.remove("adicionado");
+    if (jogoAberto && usuarioLogado() && jogoNoCarrinho(jogoAberto.id)) {
+      btnCarrinho.textContent = "✔ O jogo já foi adicionado";
+      btnCarrinho.classList.add("ja-adicionado");
+    } else {
+      btnCarrinho.textContent = "🛒 Adicionar ao carrinho";
+      btnCarrinho.classList.remove("ja-adicionado");
+    }
   }
 
   btnCarrinho.addEventListener("click", () => {
@@ -74,10 +93,12 @@
       return;
     }
 
+    if (jogoNoCarrinho(jogoAberto.id)) return; // já está lá: o botão cinza não faz nada
+
     adicionarAoCarrinho(jogoAberto.id);
     btnCarrinho.textContent = "✔ Adicionado!";
     btnCarrinho.classList.add("adicionado");
-    setTimeout(resetarBotaoCarrinho, 1200);
+    setTimeout(atualizarBotaoCarrinho, 1200); // depois vira o botão cinza
   });
 
   function filtrarJogos() {
