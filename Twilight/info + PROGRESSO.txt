@@ -6,34 +6,20 @@
 O que falta (Dividi em diversos pedaços menores para tentar facilitar):
 
 - Página de catálogo
-     - Quando não está em uma conta e se clica em um dos jogos, vai para a página CADASTRO
-     - Caso contrário, o jogo é adicionado ao CARRINHO
-     - Caso já tenha adicionado ao carrinho, mostrar "Esse jogo foi adicionado carrinho, VER CARRINHO" no lugar do botão de adicionar ao carrinho
+     FEITO!!
 
 - Página de login / cadastro
      FEITO!!
 
 - Página de ADM
-     - É sincronizado com a página CATÁLOGO e PÁGINA PRINCIPAL
-     - É possível DELETAR e EDITAR jogos que já foram cadastrados, e também ADICIONAR novos
-           - Título
-           - Descrição
-           - Gênero
-           - Preço
-           - Porcentagem de desconto
-           - Imagem de banner
-     - É possível informar um desconto de um jogo, o que tem um efeito visual levemente diferente no CATÁLOGO e na PÁGINA PRINCIPAL
+     FEITO!!
 
 - Página de carrinho
-     - Só é possível ter um de cada jogo, já que não dá pra presentear jogos na Twilight
-     - (Como um tipo de formulário) "Informe o tipo de pagamento", só que não dá para realmente pagar... obviamente
-     - Quando um dos jogos é atualizado o nome ou apagado na página ADM, tirar o produto do carrinho
-     - Mostrar o total a se pagar
+     Possível erro: O botão parece ter problemas para funcionar
 
 - Página principal
-     - Javascript que calcula quais produtos são melhores para mostrar na página, para despertar interesse (Talvez um sistema de "Pontos de interesse", 
-quanto maior for, maior a chance de aparecer na página)
+     - O javascript de jogos em destaque ainda não foi feito
 
 
 
-- Tentar fazer tudo isso em um único arquivo .js (Organizado por seções)
+(Pro final)- Tentar fazer tudo isso em um único arquivo .js (Organizado por seções)
