@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Twilight - Catálogo</title>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="../index.html">
+        <img class="logo-nav" src="../img/logo.png" alt="Logo da Twilight">
+    </a>
+        
+    <h1>Twilight</h1>
+
+    <ul class="nav-links" id="accountbox">
+        <div class="nav-links" id="buttonbox">
+            <li><a href="../login/index.html" class="nav-btn">Login</a></li>
+            <li><a href="../cadastro/index.html" class="nav-btn">Cadastrar</a></li>
+        </div>
+    </ul>
+</nav>
+
+<main class="secao-jogos">
+    <h1 class="titulo-secao">JOGOS</h1>
+
+    <div class="filtros">
+        <input id="input-pesquisa" type="search" placeholder="Buscar jogo...">
+        <select id="select-categoria"></select>
+        <button type="button" class="btn-entrar" id="btn-buscar">Buscar</button>
+    </div>
+
+    <div id="catalogo-jogos" class="grid-jogos"></div>
+</main>
+
+<!-- DETALHES DO JOGO -->
+<dialog id="modal-detalhe">
+    <div class="detalhe">
+        <div class="detalhe-capa" id="det-capa"></div>
+        <div class="detalhe-info">
+            <h2 id="det-nome"></h2>
+            <p class="det-cat" id="det-cat"></p>
+            <p id="det-desc"></p>
+            <ul class="det-lista" id="det-lista"></ul>
+            <p class="det-preco" id="det-preco"></p>
+            <div class="det-botoes">
+                <button type="button" class="btn-carrinho" id="det-carrinho">🛒 Adicionar ao carrinho</button>
+                <button type="button" class="btn-cancelar" id="det-fechar">Fechar</button>
+            </div>
+        </div>
+    </div>
+</dialog>
+
+<script src="../jogos.js"></script>
+<script src="../carrinho.js"></script>
+<script src="../script.js"></script>
+<script src="script.js"></script>
+
+<footer class="rodape">
+    <div class="rodape-grid">
+        <div class="rodape-col rodape-marca">
+            <img class="rodape-logo" src="../img/logo.png" alt="Logo da Twilight">
+            <p>Jogos para todos os estilos e todos os bolsos.</p>
+        </div>
+
+        <div class="rodape-col"></div>
+        <div class="rodape-col">
+            <h4>Dúvidas, sugestões? Fale conosco!</h4>
+            <a href="https://instagram.com/twilightgames" target="_blank">📷 Instagram: @twilight.games</a>
+            <a href="https://x.com/twilightgames" target="_blank">𝕏 X: @twilightgames</a>
+            <a href="#">📞 (11) 90000-0000</a>
+        </div>
+    </div>
+
+    <div class="rodape-base">
+        <p>&copy; 2026 Twilight. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+</body>
+</html>
