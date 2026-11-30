@@ -447,10 +447,10 @@ main { width: 100%; }
     border: 2px solid rgba(148, 48, 215, 0.596);
     border-radius: 50px 50px 12px 12px;
     padding: 30px 14px 24px;
-    transition: transform 0.2s, border-color 0.2s;
+    transition: all 0.2s;
 }
 .card-tipo:hover { transform: translateY(-6px); border-color: #aa00ff; }
-.tipo-icone { display: block; max-width: 115px; margin-bottom: 10px; }
+.tipo-icone { display: block; max-width: 115px; margin-bottom: 10px; transition: all 0.2s; }
 .card-tipo h3 { margin: 0 0 6px; }
 .card-tipo p { margin: 0; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.8); }
 
@@ -854,6 +854,7 @@ dialog h2 {
     overflow: hidden;
     cursor: pointer;
     transition: transform 0.2s, border-color 0.2s;
+    max-width: 187.5px;
 }
 
 .cat-card:hover {
@@ -863,7 +864,8 @@ dialog h2 {
 
 .cat-capa {
     position: relative;
-    height: 230px;
+    height: 250px;
+    width: 187.5px;
     background: linear-gradient(135deg, #5e0089, #1d0522) center / cover no-repeat;
 }
 
@@ -1021,7 +1023,191 @@ dialog h2 {
 .campo-erro { border-color: #e63946 !important; box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.4) !important; }
 
 
+.secao-jogos {
+  background-color: #22123d; 
+  border: 3px solid #8a2be2; 
+  border-radius: 24px;
+  padding: 25px 35px 40px 35px;
+  width: 100%;
+  max-width: 900px;
+  margin: 15px;
+}
+.titulo-secao {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+.grid-jogos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+} 
+.card-jogo {
+/*  background-color: #cfd8dc; */
+  border-radius: 22px;
+  height: 310px; 
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-jogo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4);
+}
+
+.card-info {
+  background: linear-gradient(transparent, rgba(15, 5, 30, 0.9));
+  color: white;
+  padding: 20px 15px 15px 15px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0; 
+  transition: opacity 0.25s ease;
+}
+
+.card-jogo:hover .card-info {
+  opacity: 1;
+}
+.controles {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+#input-pesquisa,
+#select-categoria {
+  background-color: #140926;
+  color: #ffffff;
+  border: 2px solid #8a2be2;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+#input-pesquisa {
+  flex: 1;
+}
+
+#input-pesquisa:focus,
+#select-categoria:focus {
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.6);
+}
+
+.sem-resultados {
+  grid-column: 1 / -1; 
+  text-align: center;
+  color: #cfd8dc;
+  font-size: 1.2rem;
+  padding: 40px 0;
+}
+
+
 /*responsividade*/
+
+@media (max-width: 530px) {
+    .titulo-site {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 990px) {
+    .card-tipo {
+        width: 100px;
+    }
+}
+
+@media (max-width: 910px) {
+    .card-tipo {
+        width: 80px;
+    }
+    .tipo-icone {
+        width: 90px;
+    }
+}
+
+@media (max-width: 795px) {
+    .card-tipo {
+        width: 65px;
+    }
+    .tipo-icone {
+        width: 65px;
+    }
+}
+
+@media (max-width: 705px) {
+    .card-tipo {
+        width: 45px;
+        font-size: 10px;
+    }
+    .tipo-icone {
+        width: 45px;
+    }
+}
+
+@media (max-width: 580px) {
+    .card-tipo {
+        width: 35px;
+        font-size: 8px;
+    }
+    .tipo-icone {
+        width: 35px;
+    }
+
+    .tipos-row {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .card-tipo {
+        width: 25px;
+        font-size: 7px;
+    }
+    .tipo-icone {
+        width: 25px;
+    }
+
+    .tipos-row {
+        gap: 8px;
+    }
+}
+
+@media (min-width: 896px) {
+    .grid-jogos {
+  grid-template-columns: repeat(4, 1fr);
+} 
+}
+
+@media (max-width: 895.9px) {
+    .grid-jogos {
+  grid-template-columns: repeat(3, 1fr);
+} 
+}
+
+@media (max-width: 695.9px) {
+    .grid-jogos {
+  grid-template-columns: repeat(2, 1fr);
+} 
+}
+
+@media (max-width: 485px) {
+    .grid-jogos {
+  grid-template-columns: repeat(1, 1fr);
+} 
+}
 
 @media (min-width: 375px) {
    .nav-btn {
@@ -1117,7 +1303,7 @@ dialog h2 {
         scroll-snap-type: x mandatory;
         padding-bottom: 10px;
     }
-    .card-tipo { flex: 0 0 170px; scroll-snap-align: center; }
+    /*.card-tipo { flex: 0 0 170px; scroll-snap-align: center; }*/
 
     .rodape-grid { grid-template-columns: 1fr; gap: 25px; }
 }

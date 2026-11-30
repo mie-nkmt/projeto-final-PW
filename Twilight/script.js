@@ -1,5 +1,6 @@
 const accountbox = document.getElementById("accountbox");
 const buttonbox = document.getElementById("buttonbox");
+const adminbtn = document.getElementById("admin-btn");
 const btnLog = document.getElementById("btnLog");
 const btnSign = document.getElementById("btnSign");
 
@@ -17,7 +18,7 @@ let account = sessionStorage.getItem("account");
 
 // CONTA
 function signlog() { 
-if (signed === "1" && buttonbox && accountbox) {
+if (signed === "1" && buttonbox && accountbox && adminbtn) {
     {
         buttonbox.remove();
 
@@ -30,16 +31,17 @@ if (signed === "1" && buttonbox && accountbox) {
         if (admLog === "1")
         {
             pfp.src = "img/icons/user/adm.png";
-
-            
         } else {
             pfp.src = "img/icons/user/common.png";
+            adminbtn.remove();
         }
 
         accountbox.appendChild(pfp);
         accountbox.appendChild(user);
     }
-}
+} else {
+        adminbtn.remove();
+    }
 }
 
 // LOGIN
@@ -54,7 +56,7 @@ function login() {
         sessionStorage.setItem("admLog", "1");
         sessionStorage.setItem("account", "twilightADM");
 
-        window.parent.location.reload();
+        window.parent.location.href = "../adm/index.html";
 
     } else {
         window.alert("Usuário ou senha incorretos");

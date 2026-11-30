@@ -89,7 +89,6 @@
 
   inputPesquisa.addEventListener("input", filtrarJogos);
   selectCategoria.addEventListener("change", filtrarJogos);
-  document.getElementById("btn-buscar").addEventListener("click", filtrarJogos);
 
   // Atualiza sozinho se o ADM cadastrar enquanto o catálogo está aberto em outra aba
   window.addEventListener("storage", e => {
