@@ -2,18 +2,18 @@ const CHAVE_JOGOS = "twilight_jogos";
 
 const CATEGORIAS = {
   acao: "Ação", combate: "Combate", corrida: "Corrida",
-  rpg: "RPG", terror: "Terror", esportes: "Esportes", puzzle: "Puzzle"
+  rpg: "RPG", terror: "Terror", esportes: "Esportes", puzzle: "Puzzle", mistery: "Mistério",
+  singleplayer:"Um jogador",  multiplayer: "Multijogador"
 };
 
 const JOGOS_INICIAIS = [
-  { id: 1, nome: "Cavalheiro Vazio", categoria: "combate" },
-  { id: 2, nome: "TGA 67", categoria: "acao" },
-  { id: 3, nome: "Cruza a Rua", categoria: "corrida" },
-  { id: 4, nome: "O Sacrifício de Isaac", categoria: "acao" }
+  { id: 1, nome: "P.O.U - Against The World", categoria: "acao", imagem: "../img/banners/P.O.U.png", destaque: true },
+  { id: 2, nome: "Steamborn", categoria: "combate", imagem: "../img/banners/Steamborn.png", destaque: false },
+  { id: 3, nome: "Cruza a Rua", categoria: "corrida", imagem: "jogo.png", destaque: false },
+  { id: 4, nome: "O Sacrifício de Isaac", categoria: "acao", imagem: "jogo.png", destaque: false }
 ].map(j => ({
   descricao: "", preco: 49.9, desconto: 0, plataforma: "", desenvolvedora: "",
-  lancamento: "", classificacao: "Livre", destaque: false,
-  imagem: "../catalogo/jogo.png", ...j
+  lancamento: "", classificacao: "Livre", ...j
 }));
 
 function salvarJogos(lista) {

@@ -1,7 +1,7 @@
 (function () {
   if (sessionStorage.getItem("admLog") !== "1") {
     window.alert("Acesso restrito ao administrador.");
-    window.location.href = "../login/index.html";
+    window.location.href = "../index.html";
     return;
   }
 
@@ -16,8 +16,6 @@
 
   $("categoria").innerHTML = '<option value="">Selecione...</option>' +
     Object.entries(CATEGORIAS).map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
-
-  $("btnSair").addEventListener("click", () => sessionStorage.clear());
 
   function redimensionar(arquivo, maxLado = 600) {
     return new Promise((resolve, reject) => {

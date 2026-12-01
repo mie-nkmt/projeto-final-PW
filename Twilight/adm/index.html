@@ -12,12 +12,35 @@
     <a href="../index.html">
         <img class="logo-nav" src="../img/logo.png" alt="Logo da Twilight">
     </a>
+    
+    <h1 class="titulo-site">Twilight</h1>
 
-    <h1>Twilight</h1>
+        <div class="nav-opt" id="admin-btn">
+            <a href="../adm/index.html" class="white">
+            Painel de administrador
+            </a>
+        </div>
 
-    <ul class="nav-links" id="accountbox">
-        <li><a href="../catalogo/index.html" class="nav-btn">Catálogo</a></li>
-        <li><a href="../login/index.html" class="nav-btn" id="btnSair">Sair</a></li>
+        <ul class="nav-links" id="accountbox">
+        <div id="buttonbox" class="nav-links">
+        <li>
+            <a class="nav-btn" onclick="abrirModal('modal-login')">Login</a>
+            <div id="modal-login" class="modal-container">
+                <div class="modal-conteudo">
+                    <span class="botao-fechar" onclick="fecharModal('modal-login')">&times;</span>
+                    <iframe id="iframeL" src="../login/index.html" class="iframe-login"></iframe>
+                </div>
+            </div>
+        </li>
+
+        <li>
+            <a class="nav-btn" onclick="abrirModal('modal-signup')">Cadastrar</a>
+            <div id="modal-signup" class="modal-container">
+                <div class="modal-conteudo">
+                    <span class="botao-fechar"onclick="fecharModal('modal-signup')">&times;</span>
+                    <iframe id="iframeS" src="../cadastro/index.html" class="iframe-login"></iframe>
+                </div>
+        </div>
     </ul>
 </nav>
 

@@ -54,12 +54,11 @@ nav ul, .nav-links {
     text-decoration: underline;
 }
 
-.nav-opt:hover {
-    text-decoration: underline; 
-}
+
 
 .nav-btn:hover {
     background-color: rgba(0, 123, 255, 0.1); 
+    cursor: pointer;
 }
 
 .nav-btn {
@@ -92,7 +91,7 @@ h1{
     transition: 0.3s;
 }
 
-.nav-opt {
+.white {
     display:flex;
     color: #ffffff;
     text-decoration: none; 
@@ -102,7 +101,13 @@ h1{
     float: left;
     gap: 7px;
     justify-content: space-between;
-    transition: all 0.3s ease;
+    transition: 0.3s;
+}
+
+.white:hover {
+    text-decoration: underline; 
+    color:#007bff;
+    transition: 0.3s;
 }
 
 .options {
@@ -123,32 +128,100 @@ nav ul, .nav-links {
     align-self: justify;
 }
 
+.pfp {
+    max-width: 30px;
+}
+
+.logout {
+    max-width: 25px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.logout:hover {
+    transform: scale(110%);
+}
+
 .user {
     font-weight: bold;
     font-size: 110%;
 }
 
-.login-container {
-    background: rgb(54, 18, 74);
-    color: white;
-    border: 2px solid rgba(148, 48, 215, 0.596); 
-    max-width: 400px;
-    width: 70%;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-    margin-bottom: 25px;
-    max-width: 450px;
+/*configuração do modal (a classe que guarda o formulario do botão de login)*/
+.modal-container{
+    display: none; /*esconde o modal por padrão*/
+    position: fixed; /*faz o modal ficar fixo na tela quando o usuário rola a página*/
+    z-index:1000; /*joga  modal pra camada mais alta e na frente de tudo*/
+    left: 0; /*define a posição do modal para o lado esquerdo da tela*/
+    top: 0; /*define a posição do modal para o topo da tela*/
+    width: 100%; /*faz o modal ocupar toda a largura da tela*/
+    height: 100%; /*faz o modal ocupar toda a altura da tela*/
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0.6); /*adiciona um fundo semitransparente para escurecer o resto da página quando o modal estiver aberto*/
 }
 
-.login-container h2 {
+.modal-conteudo {
+    position: relative;
+    background-color: none;
+    margin: 2% auto; 
+    width: 500px; 
+    height: 550px; 
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    padding: 0;
+    animation: deslizar 0.4s ease-out;
+}
+
+@keyframes deslizar {
+    from {
+        top: -300px;
+        opacity: 0;
+    }
+    to {
+        top: 0;
+        opacity: 1;
+    }
+}
+.iframe-login {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent; 
+    border-radius: 12px;
+}
+
+.botao-fechar {
+    font-size: 30px;
+    cursor: pointer;
+    margin: 10px;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao-fechar:hover{
+    color: #f58585;
+    transition: 0.2s;
+}
+
+/* IFRAME */
+
+.login {
+    background: rgb(54, 18, 74);
+    color: white;
+}
+
+/*@media (min-width: 400px) {
+    .login {
+    width: 70%;
+}
+}*/
+
+.login h2 {
     text-align: center;
     margin-bottom: 24px;
     color: #ffffff;
-}
-
-label{
-    padding: 5px;
 }
 
 .link {
@@ -168,16 +241,11 @@ label{
 .link a:hover {
     color: #0068d7; 
     text-decoration: underline; 
-}
-
-.faded{
-    margin: -10px;
-    text-align: center;
-    color: rgba(255, 255, 255, 0.459);
+    cursor: pointer;
 }
 
 .btn-entrar {
-    width: 100%;
+    width: 80%;
     padding: 12px;
     background-color: #7916f2;
     color: white;
@@ -212,6 +280,11 @@ label{
     transition: border-color 0.3s;
 }
 
+
+label{
+    padding: 5px;
+}
+
 .pass {
     color: black;
 }
@@ -222,7 +295,8 @@ label{
 }
 
 .input-group {
-    margin-bottom: 15px;
+    margin-bottom: 10px;
+    width: 80%;
 }
 
 .input-group label {
@@ -373,7 +447,7 @@ main { width: 100%; }
 
 .tipos-row {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 16px;
 }
 .card-tipo {
@@ -381,10 +455,10 @@ main { width: 100%; }
     border: 2px solid rgba(148, 48, 215, 0.596);
     border-radius: 50px 50px 12px 12px;
     padding: 30px 14px 24px;
-    transition: transform 0.2s, border-color 0.2s;
+    transition: all 0.2s;
 }
 .card-tipo:hover { transform: translateY(-6px); border-color: #aa00ff; }
-.tipo-icone { display: block; font-size: 2.4rem; margin-bottom: 10px; }
+.tipo-icone { display: block; max-width: 115px; margin-bottom: 10px; transition: all 0.2s; }
 .card-tipo h3 { margin: 0 0 6px; }
 .card-tipo p { margin: 0; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.8); }
 
@@ -788,6 +862,7 @@ dialog h2 {
     overflow: hidden;
     cursor: pointer;
     transition: transform 0.2s, border-color 0.2s;
+    max-width: 187.5px;
 }
 
 .cat-card:hover {
@@ -797,7 +872,8 @@ dialog h2 {
 
 .cat-capa {
     position: relative;
-    height: 230px;
+    height: 250px;
+    width: 187.5px;
     background: linear-gradient(135deg, #5e0089, #1d0522) center / cover no-repeat;
 }
 
@@ -850,6 +926,7 @@ dialog h2 {
 
 .detalhe-capa {
     min-height: 280px;
+    width: 210px;
     border-radius: 10px;
     background: linear-gradient(135deg, #5e0089, #1d0522) center / cover no-repeat;
 }
@@ -955,7 +1032,191 @@ dialog h2 {
 .campo-erro { border-color: #e63946 !important; box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.4) !important; }
 
 
+.secao-jogos {
+  background-color: #22123d; 
+  border: 3px solid #8a2be2; 
+  border-radius: 24px;
+  padding: 25px 35px 40px 35px;
+  width: 100%;
+  max-width: 900px;
+  margin: 15px;
+}
+.titulo-secao {
+  color: #ffffff;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+.grid-jogos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+} 
+.card-jogo {
+/*  background-color: #cfd8dc; */
+  border-radius: 22px;
+  height: 310px; 
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-jogo:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(138, 43, 226, 0.4);
+}
+
+.card-info {
+  background: linear-gradient(transparent, rgba(15, 5, 30, 0.9));
+  color: white;
+  padding: 20px 15px 15px 15px;
+  font-weight: bold;
+  text-align: center;
+  opacity: 0; 
+  transition: opacity 0.25s ease;
+}
+
+.card-jogo:hover .card-info {
+  opacity: 1;
+}
+.controles {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+#input-pesquisa,
+#select-categoria {
+  background-color: #140926;
+  color: #ffffff;
+  border: 2px solid #8a2be2;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+#input-pesquisa {
+  flex: 1;
+}
+
+#input-pesquisa:focus,
+#select-categoria:focus {
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.6);
+}
+
+.sem-resultados {
+  grid-column: 1 / -1; 
+  text-align: center;
+  color: #cfd8dc;
+  font-size: 1.2rem;
+  padding: 40px 0;
+}
+
+
 /*responsividade*/
+
+@media (max-width: 530px) {
+    .titulo-site {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 990px) {
+    .card-tipo {
+        width: 100px;
+    }
+}
+
+@media (max-width: 910px) {
+    .card-tipo {
+        width: 80px;
+    }
+    .tipo-icone {
+        width: 90px;
+    }
+}
+
+@media (max-width: 795px) {
+    .card-tipo {
+        width: 65px;
+    }
+    .tipo-icone {
+        width: 65px;
+    }
+}
+
+@media (max-width: 705px) {
+    .card-tipo {
+        width: 45px;
+        font-size: 10px;
+    }
+    .tipo-icone {
+        width: 45px;
+    }
+}
+
+@media (max-width: 580px) {
+    .card-tipo {
+        width: 35px;
+        font-size: 8px;
+    }
+    .tipo-icone {
+        width: 35px;
+    }
+
+    .tipos-row {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 500px) {
+    .card-tipo {
+        width: 25px;
+        font-size: 7px;
+    }
+    .tipo-icone {
+        width: 25px;
+    }
+
+    .tipos-row {
+        gap: 8px;
+    }
+}
+
+@media (min-width: 896px) {
+    .grid-jogos {
+  grid-template-columns: repeat(4, 1fr);
+} 
+}
+
+@media (max-width: 895.9px) {
+    .grid-jogos {
+  grid-template-columns: repeat(3, 1fr);
+} 
+}
+
+@media (max-width: 695.9px) {
+    .grid-jogos {
+  grid-template-columns: repeat(2, 1fr);
+} 
+}
+
+@media (max-width: 485px) {
+    .grid-jogos {
+  grid-template-columns: repeat(1, 1fr);
+} 
+}
 
 @media (min-width: 375px) {
    .nav-btn {
@@ -988,21 +1249,21 @@ dialog h2 {
 }
 
 @media (min-width: 375px) {
-   .nav-opt {
+   .white {
     font-size: 12px;
     gap: 10px;
 }
 }
 
 @media (min-width: 1024px) {
-    .nav-opt {
+    .white {
     font-size: 16px;
     gap: 20px;
 }
 }
 
 @media (min-width: 375px) {
-    .nav-links {
+    .white {
     margin-right: -30px;
     gap: 2px;
 }
@@ -1051,7 +1312,7 @@ dialog h2 {
         scroll-snap-type: x mandatory;
         padding-bottom: 10px;
     }
-    .card-tipo { flex: 0 0 170px; scroll-snap-align: center; }
+    /*.card-tipo { flex: 0 0 170px; scroll-snap-align: center; }*/
 
     .rodape-grid { grid-template-columns: 1fr; gap: 25px; }
 }

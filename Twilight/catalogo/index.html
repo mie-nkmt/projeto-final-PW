@@ -12,14 +12,34 @@
     <a href="../index.html">
         <img class="logo-nav" src="../img/logo.png" alt="Logo da Twilight">
     </a>
-    <div class="options">
-        <a href="index.html" class="nav-opt">Catálogo</a>
-    </div>
+    
+    <h1 class="titulo-site">Twilight</h1>
 
-    <ul class="nav-links" id="accountbox">
-        <div class="nav-links" id="buttonbox">
-            <li><a href="../login/index.html" class="nav-btn">Login</a></li>
-            <li><a href="../cadastro/index.html" class="nav-btn">Cadastrar</a></li>
+        <div class="nav-opt" id="admin-btn">
+            <a href="../adm/index.html" class="white">
+            Painel de administrador
+            </a>
+        </div>
+
+        <ul class="nav-links" id="accountbox">
+        <div id="buttonbox" class="nav-links">
+        <li>
+            <a class="nav-btn" onclick="abrirModal('modal-login')">Login</a>
+            <div id="modal-login" class="modal-container">
+                <div class="modal-conteudo">
+                    <span class="botao-fechar" onclick="fecharModal('modal-login')">&times;</span>
+                    <iframe id="iframeL" src="../login/index.html" class="iframe-login"></iframe>
+                </div>
+            </div>
+        </li>
+
+        <li>
+            <a class="nav-btn" onclick="abrirModal('modal-signup')">Cadastrar</a>
+            <div id="modal-signup" class="modal-container">
+                <div class="modal-conteudo">
+                    <span class="botao-fechar"onclick="fecharModal('modal-signup')">&times;</span>
+                    <iframe id="iframeS" src="../cadastro/index.html" class="iframe-login"></iframe>
+                </div>
         </div>
     </ul>
 </nav>
@@ -30,7 +50,6 @@
     <div class="filtros">
         <input id="input-pesquisa" type="search" placeholder="Buscar jogo...">
         <select id="select-categoria"></select>
-        <button type="button" class="btn-entrar" id="btn-buscar">Buscar</button>
     </div>
 
     <div id="catalogo-jogos" class="grid-jogos"></div>
@@ -60,7 +79,24 @@
 <script src="script.js"></script>
 
 <footer class="rodape">
-    <div class="rodape-base"><p>&copy; 2026 Twilight</p></div>
+    <div class="rodape-grid">
+        <div class="rodape-col rodape-marca">
+            <img class="rodape-logo" src="../img/logo.png" alt="Logo da Twilight">
+            <p>Jogos para todos os estilos e todos os bolsos.</p>
+        </div>
+
+        <div class="rodape-col"></div>
+        <div class="rodape-col">
+            <h4>Dúvidas, sugestões? Fale conosco!</h4>
+            <a href="https://instagram.com/twilightgames" target="_blank">📷 Instagram: @twilight.games</a>
+            <a href="https://x.com/twilightgames" target="_blank">𝕏 X: @twilightgames</a>
+            <a href="#">📞 (11) 90000-0000</a>
+        </div>
+    </div>
+
+    <div class="rodape-base">
+        <p>&copy; 2026 Twilight. Todos os direitos reservados.</p>
+    </div>
 </footer>
 
 </body>
