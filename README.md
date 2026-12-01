@@ -17,4 +17,4 @@ Laura Mie - HTML, parte do CSS e JavaScript da página de catálogo (Incluindo o
 
 Pedro Frizzo - Javascript do sistema de carrinho e correção de alguns erros na comunicação entre os códigos de JavaScript.
 
-Miguel - HTML e Javascript da página de ADM (Incluindo o sistema de upload de fotos do computador para o site) e comunicação da página de ADM com as outras páginas.
+Miguel Henrique - HTML e Javascript da página de ADM (Incluindo o sistema de upload de fotos do computador para o site) e comunicação da página de ADM com as outras páginas.
