@@ -1,5 +1,7 @@
 Projeto: Twilight
 
+Membros: Rafael Santana, Laura Mie, Pedro Frizzo e Miguel Henrique
+
 ---Instruções para que o site funcione como o esperado:---
    - Tenha a extensão "Live Server" do VS Code baixada e instalada;
    - Abra o index.html da primeira página no VS Code e clique no botão do canto inferior direito da tela, escrito "Go live"
