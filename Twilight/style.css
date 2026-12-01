@@ -504,6 +504,10 @@ main { width: 100%; }
     white-space: nowrap;
 }
 
+.logo-princ {
+    max-width: 500px;
+}
+
 .jogos-row {
     max-width: 1200px;
     width: 100%;
@@ -537,7 +541,7 @@ main { width: 100%; }
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-    background-color: #1a0626;
+    /*background-color: #1a0626; */
     width: 100%;
     height: 240px !important; /* aumenta a área da imagem */
     background-size: contain !important;
@@ -1204,6 +1208,14 @@ dialog h2 {
     .tipo-icone {
         width: 45px;
     }
+
+    .logo-princ {
+        max-width: 300px;
+    }
+
+    .nav-carrinho {
+        max-width: 20px;
+    }
 }
 
 @media (max-width: 580px) {
@@ -1279,6 +1291,10 @@ dialog h2 {
     width: 50px;
     margin-left: -25px;
 }
+
+    #accountbox {
+        margin-right: 15px;
+    }
 }
 
 @media (min-width: 1024px) {

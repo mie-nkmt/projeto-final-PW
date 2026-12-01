@@ -70,7 +70,7 @@
 
     if (!usuarioLogado()) { // sem login: manda para a tela de login
       window.alert("Entre na sua conta para adicionar jogos ao carrinho.");
-      window.location.href = "../login/index.html";
+      modal.close()
       return;
     }
 
