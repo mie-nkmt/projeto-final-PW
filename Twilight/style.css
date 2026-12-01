@@ -505,11 +505,14 @@ main { width: 100%; }
 }
 
 .jogos-row {
+    max-width: 1200px;
+    width: 100%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-bottom: 25px;
+    gap: 24px;
+    margin: 0 auto 25px;
 }
+
 .card-jogo {
     text-align: left;
     background: rgb(54, 18, 74);
@@ -518,11 +521,48 @@ main { width: 100%; }
     overflow: hidden;
     transition: transform 0.2s, border-color 0.2s;
 }
+
+.jogos-row .card-jogo {
+    height: auto !important;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.jogos-row .jogo-capa {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3; 
+    height: auto;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #1a0626;
+    width: 100%;
+    height: 240px !important; /* aumenta a área da imagem */
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
 .card-jogo:hover { transform: translateY(-6px); border-color: #aa00ff; }
 .jogo-capa {
     position: relative;
-    height: 150px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    background-size: contain; /* mostra a imagem inteira sem cortar */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #1a0626;
 }
+
+.jogo-capa .jogos-row img {
+   width: 100%;
+    height: 100%;
+    object-fit: contain !important;
+}
+
 .capa-1 { background: linear-gradient(135deg, #ff5f6d, #6a0572); }
 .capa-2 { background: linear-gradient(135deg, #4facfe, #5b1a9a); }
 .capa-3 { background: linear-gradient(135deg, #434343, #aa00ff); }

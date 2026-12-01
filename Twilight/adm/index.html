@@ -50,6 +50,7 @@
         <div>
             <h2>Painel do ADM</h2>
             <p class="adm-sub" id="resumo">Jogos cadastrados: 0</p>
+            <p class="adm-sub" id="resumoDestaques"></p>
         </div>
         <button type="button" class="btn-entrar btn-novo" id="btnNovo">+ Novo jogo</button>
     </div>
@@ -142,6 +143,13 @@
                     <label for="lancamento">Data de lançamento</label>
                     <input type="date" id="lancamento">
                 </div>
+
+                <div class="input-group span-2">
+                    <label class="check-destaque" for="destaque">
+                        <input type="checkbox" id="destaque"> ★ Colocar em destaque na home
+                    </label>
+                    <small class="adm-sub" id="destaqueInfo"></small>
+                </div>
             </div>
         </div>
 
@@ -159,7 +167,22 @@
 <script src="adm.js"></script>
 
 <footer class="rodape">
-    <div class="rodape-base"><p>&copy; 2026 Twilight</p></div>
+    <div class="rodape-grid">
+        <div class="rodape-col rodape-marca">
+            <img class="rodape-logo" src="../img/logo.png" alt="Logo da Twilight">
+            <p>Uma variedade de jogos em um único lugar!</p>
+        </div>
+
+        <div class="rodape-col"></div>
+        <div class="rodape-col">
+            <h4>Dúvidas, sugestões? Fale conosco!</h4>
+            <p>Email: GamesByTwilight@gmail.com</p>
+        </div>
+    </div>
+
+    <div class="rodape-base">
+        <p>&copy; 2026 Twilight. Todos os direitos reservados.</p>
+    </div>
 </footer>
 
 </body>

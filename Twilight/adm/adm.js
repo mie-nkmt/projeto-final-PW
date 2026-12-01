@@ -12,6 +12,7 @@
 
   const modal = $("modal-jogo");
   const form = $("form-jogo");
+  const MAX_DESTAQUES = 3; // NOVO: teto de jogos em destaque na home
   const chkDestaque = $("destaque"); // CORREÇÃO 1: pode não existir no HTML (aí o destaque fica como está)
 
   $("categoria").innerHTML = '<option value="">Selecione...</option>' +
@@ -75,6 +76,26 @@
   const campos = ["nome", "descricao", "categoria", "classificacao", "preco",
                   "desconto", "plataforma", "desenvolvedora", "lancamento"];
 
+  // NOVO: quantos OUTROS jogos já estão em destaque (não conta o jogo que está sendo editado)
+  function outrosDestaques() {
+    return jogos.filter(j => j.destaque && j.id !== editandoId).length;
+  }
+
+  // NOVO: trava a caixinha de destaque quando já existem 3 (a não ser que este jogo já seja um dos 3)
+  function atualizarCaixaDestaque(jogoAtual) {
+    if (!chkDestaque) return;
+    const usados = outrosDestaques();
+    const jaEhDestaque = !!(jogoAtual && jogoAtual.destaque);
+    const cheio = usados >= MAX_DESTAQUES && !jaEhDestaque;
+    chkDestaque.disabled = cheio;
+    if (cheio) chkDestaque.checked = false;
+    if ($("destaqueInfo")) {
+      $("destaqueInfo").textContent = cheio
+        ? `Limite de ${MAX_DESTAQUES} destaques atingido. Tire o destaque de outro jogo para liberar.`
+        : `Destaques em uso: ${usados + (jaEhDestaque ? 1 : 0)}/${MAX_DESTAQUES}`;
+    }
+  }
+
   function abrirModal(jogo) {
     form.reset();
     mostrarErro([]);
@@ -88,6 +109,7 @@
     } else {
       $("desconto").value = 0;
     }
+    atualizarCaixaDestaque(jogo); // NOVO
     mostrarPrevia(imagemAtual);
     atualizarPrecoFinal();
     modal.showModal();
@@ -126,6 +148,10 @@
     if (!dados.nome) { erros.push("Digite o nome do jogo."); $("nome").classList.add("campo-erro"); }
     if (!dados.categoria) { erros.push("Escolha uma categoria."); $("categoria").classList.add("campo-erro"); }
     if (isNaN(dados.preco) || dados.preco < 0) { erros.push("Digite um preço válido (pode ser 0)."); $("preco").classList.add("campo-erro"); }
+    // NOVO: não deixa passar de 3 destaques
+    if (dados.destaque && outrosDestaques() >= MAX_DESTAQUES) {
+      erros.push(`Só pode haver ${MAX_DESTAQUES} jogos em destaque. Tire o destaque de outro jogo primeiro.`);
+    }
     mostrarErro(erros);
     if (erros.length) return;
 
@@ -172,6 +198,14 @@
           <button type="button" class="btn-tab btn-excluir" data-acao="excluir" data-id="${j.id}">Excluir</button>
         </td>
       </tr>`).join("");
+
+    // NOVO: resumo dos destaques (ordem na home = menor ID primeiro)
+    const destaques = jogos.filter(j => j.destaque).sort((a, b) => a.id - b.id);
+    if ($("resumoDestaques")) {
+      $("resumoDestaques").textContent = destaques.length
+        ? `★ Destaques na home (${destaques.length}/${MAX_DESTAQUES}): ` + destaques.map((j, i) => `#${i + 1} ${j.nome}`).join(" · ")
+        : `★ Destaques na home: nenhum (0/${MAX_DESTAQUES})`;
+    }
   }
 
   $("tabela").addEventListener("click", e => {
